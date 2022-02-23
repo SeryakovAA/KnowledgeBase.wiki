@@ -8,8 +8,8 @@
 
 Клонировать репозиторий:
 
-`git --clone https://github.com/SeryakovAA/DemoWiki.wiki.git`
+`git clone https://github.com/SeryakovAA/DemoWiki.wiki.git`
 
 Клонировать вики страницу репозитория:
 
-`git --clone https://github.com/SeryakovAA/DemoWiki.wiki.git`
+`git clone https://github.com/SeryakovAA/DemoWiki.wiki.git`
