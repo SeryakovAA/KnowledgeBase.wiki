@@ -14,10 +14,16 @@
 
 `git clone https://github.com/SeryakovAA/DemoWiki.wiki.git`
 
-Сконфигурировать локальный репозиторий:
+**Сконфигурировать локальный репозиторий:**
 
 Установить имя, почтовый адрес для идентификации коммитов:
  
 `git config --global user.name "username"`
-`git config --global user.email "username@email.ru"` 
+
+`git config --global user.email "username@email.ru"`
+
+Проверить все сконфигурированные настройки:
+
+`git config -l`
+ 
  
