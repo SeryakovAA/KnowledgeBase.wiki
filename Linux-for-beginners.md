@@ -118,6 +118,10 @@ chmod  ugo+x  myfile.txt   добавить X всем
 
 chmod  o=rw   myfile.txt   установить RW всем остальным
 
+Установить право на каталог NewFolder для пользователя usr1cv8 включая вложенные в него директории:
+
+`sudo chown usr1cv8 NewFolder/`
+
  u = user
 
  g = group
