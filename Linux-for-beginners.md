@@ -71,7 +71,7 @@ ls - список файлов в текущей директории, -l - па
 1. Монтирование шары windows
 2. sudo apt-get install cifs-utils - команда установки утилиты для работы с протоколом SIFS(SMB) (команда для ubuntu) ели еще  не установлена
  
-3. Открыть общий доступ к каталогу (file://LAPTOP-IJG8P4J2/Ubuntu18) Адрес в windows: \\LAPTOP-IJG8P4J2\Ubuntu18
+3. Открыть общий доступ к каталогу (file://ComputerName/Ubuntu18) Адрес в windows: \\ComputerName\Ubuntu18
 4. Получить адрес компьютера заменить в адресе
 4. mount -t cifs //192.168.1.72/Ubuntu18 /mnt/ShareHost -o user=administrator
 
